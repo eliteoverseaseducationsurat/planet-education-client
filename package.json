@@ -9,11 +9,14 @@
     "@testing-library/user-event": "^13.5.0",
     "axios": "^1.21.0",
     "canvas-confetti": "^1.9.4",
+    "cross-spawn": "^7.1.0",
+    "proxy-addr": "^2.0.8",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-helmet-async": "^3.0.0",
     "react-scripts": "5.0.1",
-    "web-vitals": "^2.1.4"
+    "web-vitals": "^2.1.4",
+    "websocket-driver": "^0.8.0"
   },
   "scripts": {
     "start": "react-scripts start",
